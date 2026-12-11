@@ -21,7 +21,7 @@ pub fn compare(before_path: &str, after_path: &str, threshold: f64) -> Result<Di
     }
 
     let (width, height) = before.dimensions();
-    let total_pixels = (width * height) as u64;
+    let total_pixels = width as u64 * height as u64;
     let before_rgb = before.to_rgb8();
     let after_rgb = after.to_rgb8();
 
